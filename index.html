@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koko Choco PLT — Halal Patisserie &amp; Chocolate Specialist | Kuantan, Malaysia</title>
+  <meta name="description" content="Koko Choco PLT is a JAKIM Halal-certified bakery, patisserie, and chocolate specialist in Kuantan, Pahang, serving retail customers and B2B cafe &amp; hospitality partners since 2016.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a href="#top" class="brand" id="brand-logo">
+          <span class="brand__name">Koko Choco PLT</span>
+          <span class="brand__sub">Kuantan &middot; Since 2016</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#offerings">What We Offer</a></li>
+          <li><a href="#partnerships">Retail &amp; B2B</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Get in Touch</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a
+            href="https://wa.me/60189123516"
+            target="_blank"
+            rel="noopener"
+            class="btn btn--primary btn--sm btn--desktop"
+            id="header-whatsapp-cta"
+          >
+            WhatsApp Order
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div class="mobile-menu" id="mobile-menu">
+        <ul>
+          <li><a href="#offerings">What We Offer</a></li>
+          <li><a href="#partnerships">Retail &amp; B2B</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Get in Touch</a></li>
+        </ul>
+        <a href="https://wa.me/60189123516" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+          WhatsApp 018-912 3516
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">JAKIM Halal-Certified Bakery, Patisserie &amp; Chocolate Specialist</span>
+          <h1 class="hero__title">
+            Handcrafted desserts for <em>cafes</em> &amp; everyday moments.
+          </h1>
+          <p class="hero__lead">
+            Based in Kuantan, Pahang and proudly serving Malaysia since 2016, Koko Choco PLT crafts and supplies delicious, high-quality desserts and baked goods for both everyday retail customers and B2B partners.
+          </p>
+          <div class="hero__cta">
+            <a href="#offerings" class="btn btn--primary" id="hero-explore-btn">Explore Offerings</a>
+            <a href="#contact" class="btn btn--secondary" id="hero-contact-btn">Wholesale &amp; Retail Inquiry</a>
+          </div>
+          <div class="hero__facts">
+            <div>
+              <span class="fact__label">Halal Status</span>
+              <span class="fact__value">100% JAKIM Certified</span>
+            </div>
+            <div>
+              <span class="fact__label">Established</span>
+              <span class="fact__value">Since 2016</span>
+            </div>
+            <div>
+              <span class="fact__label">Kitchen</span>
+              <span class="fact__value">Kuantan, Pahang</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__frame">
+            <img
+              src="images/hero-patisserie.jpg"
+              alt="Handcrafted dark chocolate mousse petite gateaux, flaky butter croissants, and pastel macarons on a travertine counter"
+              width="1200"
+              height="900"
+            >
+          </div>
+          <div class="hero__caption">
+            <span>Petite gateaux, croissants &amp; macarons</span>
+            <span>Supplied to Kuantan cafes including Ms. Elliot at Hock Bee</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What We Offer -->
+    <section class="section section--oat" id="offerings">
+      <div class="container">
+        <div class="offerings__top">
+          <div class="section__header">
+            <span class="eyebrow">What We Offer</span>
+            <h2>Patisserie, whole cakes &amp; artisanal breads</h2>
+            <p>
+              Crafted with imported chocolate and premium ingredients—ready for cafe displays, hotel banquets, gifting, and home tables.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter product categories">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" id="filter-all">All</button>
+            <button type="button" class="filter-tab" data-filter="cakes" role="tab" aria-selected="false" id="filter-cakes">Desserts &amp; Cakes</button>
+            <button type="button" class="filter-tab" data-filter="breads" role="tab" aria-selected="false" id="filter-breads">Pastries &amp; Breads</button>
+            <button type="button" class="filter-tab" data-filter="macarons" role="tab" aria-selected="false" id="filter-macarons">Macarons</button>
+          </div>
+        </div>
+
+        <div class="offerings__grid">
+          <article class="offering-card" data-category="cakes">
+            <div>
+              <div class="offering-card__meta">
+                <span class="offering-card__num">01</span>
+                <span class="offering-card__tag">Individual Servings</span>
+              </div>
+              <h3>Petite Gateaux &amp; Individual Desserts</h3>
+              <p>
+                Handcrafted mousse cakes, tarts, and local-inspired treats designed for effortless plating and refined dessert counters.
+              </p>
+            </div>
+            <div class="offering-card__items">
+              <span class="item-chip">Mousse Cakes</span>
+              <span class="item-chip">Artisanal Tarts</span>
+              <span class="item-chip">Local-Inspired Treats</span>
+            </div>
+          </article>
+
+          <article class="offering-card" data-category="cakes">
+            <div>
+              <div class="offering-card__meta">
+                <span class="offering-card__num">02</span>
+                <span class="offering-card__tag">Pre-Cut 8-Inch</span>
+              </div>
+              <h3>Whole Cakes (8-inch)</h3>
+              <p>
+                Pre-cut, ready-to-serve signature cheesecakes, classic favourites, and rich chocolate indulgence cakes with consistent slice portions.
+              </p>
+            </div>
+            <div class="offering-card__items">
+              <span class="item-chip">Signature Cheesecakes</span>
+              <span class="item-chip">Classic Favourites</span>
+              <span class="item-chip">Chocolate Indulgence</span>
+            </div>
+          </article>
+
+          <article class="offering-card" data-category="breads">
+            <div>
+              <div class="offering-card__meta">
+                <span class="offering-card__num">03</span>
+                <span class="offering-card__tag">Viennoiserie &amp; Loaves</span>
+              </div>
+              <h3>Artisanal Pastries &amp; Breads</h3>
+              <p>
+                Flaky butter croissants, <em>pain au chocolat</em>, focaccia, brioche loaves, and sourdough baked for crisp crusts and tender crumbs.
+              </p>
+            </div>
+            <div class="offering-card__items">
+              <span class="item-chip">Butter Croissants</span>
+              <span class="item-chip">Pain au Chocolat</span>
+              <span class="item-chip">Focaccia</span>
+              <span class="item-chip">Brioche Loaves</span>
+              <span class="item-chip">Sourdough</span>
+            </div>
+          </article>
+
+          <article class="offering-card" data-category="macarons">
+            <div>
+              <div class="offering-card__meta">
+                <span class="offering-card__num">04</span>
+                <span class="offering-card__tag">Gifting &amp; Events</span>
+              </div>
+              <h3>Macarons</h3>
+              <p>
+                Classic and premium flavours with delicate shells and rich ganache fillings—perfect for gifting, events, or cafe displays.
+              </p>
+            </div>
+            <div class="offering-card__items">
+              <span class="item-chip">Classic Flavours</span>
+              <span class="item-chip">Premium Flavours</span>
+              <span class="item-chip">Events &amp; Displays</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-pair">
+          <figure class="gallery-figure">
+            <img
+              src="images/signature-cakes.jpg"
+              alt="Pre-cut 8-inch dark chocolate indulgence cake, signature cheesecake, and macarons on stoneware plates"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+            <figcaption>
+              <strong>Whole Cakes &amp; Macarons</strong>
+              <span>Pre-cut 8-inch cakes &amp; handcrafted macarons</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-figure">
+            <img
+              src="images/artisan-pastries.jpg"
+              alt="Flaky butter croissants, pain au chocolat, brioche loaf, sourdough bread, and rosemary focaccia on oak table"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+            <figcaption>
+              <strong>Artisanal Pastries &amp; Breads</strong>
+              <span>Croissants, pain au chocolat, brioche &amp; sourdough</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Retail & B2B Partnerships -->
+    <section class="section" id="partnerships">
+      <div class="container partners__grid">
+        <div class="partners__copy">
+          <span class="eyebrow">Retail &amp; B2B Supply</span>
+          <h2>Built for both cafe counters and home tables</h2>
+          <p>
+            We partner with cafes, restaurants, hotels, bakeries, and food retailers across Malaysia—while remaining welcoming and accessible for everyday retail customers.
+          </p>
+          <p>
+            Every cake is delivered frozen to lock in peak freshness without preservatives, giving hospitality teams predictable inventory and zero-stress prep.
+          </p>
+
+          <div class="partner-callout">
+            <div class="partner-callout__label">Kuantan Cafe Partner</div>
+            <p>
+              We actively supply cafes around Kuantan, including prominent local names such as <strong>Ms. Elliot at Hock Bee</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-panel">
+          <div class="workflow-panel__header">
+            <h3>Freshness &amp; Storage Guide</h3>
+            <div class="audience-switch" role="group" aria-label="Select customer type">
+              <button type="button" class="audience-btn is-active" data-audience="b2b" id="audience-b2b">B2B Partners</button>
+              <button type="button" class="audience-btn" data-audience="retail" id="audience-retail">Retail</button>
+            </div>
+          </div>
+
+          <div class="thaw-stats">
+            <div class="thaw-stat">
+              <span class="thaw-stat__num">15 Days</span>
+              <span class="thaw-stat__label">In the freezer</span>
+            </div>
+            <div class="thaw-stat">
+              <span class="thaw-stat__num">3 Days</span>
+              <span class="thaw-stat__label">In the chiller</span>
+            </div>
+            <div class="thaw-stat">
+              <span class="thaw-stat__num">1 Hour</span>
+              <span class="thaw-stat__label">Thaw to serve</span>
+            </div>
+          </div>
+
+          <p class="audience-detail" id="audience-summary">
+            Designed for cafes, restaurants, hotels, bakeries, and food retailers. Stock your display with zero waste and consistent JAKIM Halal-certified quality.
+          </p>
+          <ul class="audience-list" id="audience-list">
+            <li>Pre-cut 8-inch whole cakes for fast, uniform portioning</li>
+            <li>Frozen delivery locks in freshness for up to 15 days in the freezer</li>
+            <li>Thaws in just 1 hour—ready to plate and serve on demand</li>
+            <li>Trusted by Kuantan cafes including Ms. Elliot at Hock Bee</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section section--cocoa" id="why-us">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow eyebrow--light">Why Choose Us</span>
+          <h2>Certified standards, consistent craft</h2>
+          <p>
+            Since 2016, our kitchen has combined strict Halal compliance with imported chocolate and reliable cold-chain convenience.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-card__index">01 / Compliance</span>
+            <h3>100% Halal Certified</h3>
+            <p>
+              Certified by JAKIM Malaysia, with strict quality control and full ingredient traceability across every batch.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-card__index">02 / Convenience</span>
+            <h3>Fresh &amp; Convenient</h3>
+            <p>
+              Our cakes are delivered frozen to lock in freshness—easy to store (up to 15 days in the freezer or 3 days in the chiller) and ready to serve after just 1 hour of thawing.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-card__index">03 / Ingredients</span>
+            <h3>Trusted Quality</h3>
+            <p>
+              We use premium ingredients, including imported chocolate, so every bite tastes consistently great.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get in Touch -->
+    <section class="section" id="contact">
+      <div class="container contact__grid">
+        <div>
+          <div class="section__header" style="margin-bottom: 1.5rem;">
+            <span class="eyebrow">Get in Touch</span>
+            <h2>Visit our Kuantan kitchen or start an order</h2>
+            <p>
+              Reach out for wholesale cafe partnerships, event macarons, or retail cake orders.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <a
+              href="https://maps.google.com/?q=B-880,+Jalan+Air+Putih,+25300+Kuantan,+Pahang"
+              target="_blank"
+              rel="noopener"
+              class="contact-item"
+              id="contact-location"
+            >
+              <span class="contact-item__label">Location</span>
+              <span class="contact-item__value">B-880, Jalan Air Putih, 25300 Kuantan, Pahang</span>
+              <span class="contact-item__hint">Open in Google Maps &rarr;</span>
+            </a>
+
+            <a
+              href="https://wa.me/60189123516"
+              target="_blank"
+              rel="noopener"
+              class="contact-item"
+              id="contact-whatsapp"
+            >
+              <span class="contact-item__label">Phone / WhatsApp</span>
+              <span class="contact-item__value">018-912 3516</span>
+              <span class="contact-item__hint">Chat on WhatsApp &rarr;</span>
+            </a>
+
+            <a
+              href="mailto:kokocafemy@gmail.com"
+              class="contact-item"
+              id="contact-email"
+            >
+              <span class="contact-item__label">Email</span>
+              <span class="contact-item__value">kokocafemy@gmail.com</span>
+              <span class="contact-item__hint">Send an email &rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="inquiry-card">
+          <h3>Quick Order &amp; Partnership Inquiry</h3>
+          <p class="inquiry-card__sub">
+            Prepare your message below and send it directly via WhatsApp or email.
+          </p>
+
+          <form class="form-grid" id="inquiry-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="inquiry-name">Your Name or Cafe / Business</label>
+                <input type="text" id="inquiry-name" name="name" placeholder="e.g. Aina / Kopi &amp; Co.">
+              </div>
+
+              <div class="field">
+                <label for="inquiry-type">Customer Type</label>
+                <select id="inquiry-type" name="type">
+                  <option value="B2B Partner (Cafe / Hotel)">B2B Partner (Cafe / Hotel)</option>
+                  <option value="Retail Customer">Retail Customer</option>
+                  <option value="Events &amp; Gifting">Events &amp; Gifting</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inquiry-interest">Product Interest</label>
+              <select id="inquiry-interest" name="interest">
+                <option value="Petite Gateaux &amp; Desserts">Petite Gateaux &amp; Desserts</option>
+                <option value="Whole Cakes (8-inch)">Whole Cakes (8-inch)</option>
+                <option value="Artisanal Pastries &amp; Breads">Artisanal Pastries &amp; Breads</option>
+                <option value="Macarons">Macarons</option>
+                <option value="Full B2B Wholesale Catalogue">Full B2B Wholesale Catalogue</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="inquiry-notes">Message / Quantity / Delivery Notes</label>
+              <textarea id="inquiry-notes" name="notes" rows="3" placeholder="Tell us what you are looking for or ask for our current menu..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--accent" id="send-whatsapp-btn">
+                Send via WhatsApp
+              </button>
+              <button type="button" class="btn btn--secondary" id="send-email-btn">
+                Send via Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__copy">
+        <strong>Koko Choco PLT</strong> &middot; Halal-certified bakery, patisserie &amp; chocolate specialist &middot; Kuantan, Pahang (Since 2016)
+      </div>
+      <div class="footer__links">
+        <a href="#offerings">Offerings</a>
+        <a href="#partnerships">Retail &amp; B2B</a>
+        <a href="#why-us">Why Us</a>
+        <a href="tel:+60189123516">018-912 3516</a>
+        <a href="mailto:kokocafemy@gmail.com">kokocafemy@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
